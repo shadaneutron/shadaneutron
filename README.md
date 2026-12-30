@@ -23,6 +23,11 @@ I am open to remote opportunities in AI/NLP, data analysis, Python development, 
 
 ## Featured projects
 
+### [Wasl Ops — AI Operations Agent](https://github.com/shadaneutron/ai-operations-agent)
+Bilingual Arabic/English AI operations agent with a full RTL/LTR interface toggle. It classifies incoming requests, extracts entities and deadlines, retrieves company documents with hybrid RAG and citations, plans and runs internal tools, and holds external replies for human approval, with automation rules, a worker queue, and a full audit log. The ticket classifier was trained and evaluated on an external Kaggle dataset (28,587 cleaned tickets; 75.03% held-out accuracy).
+
+**Stack:** FastAPI, React, TypeScript, PostgreSQL/SQLite, scikit-learn, BM25 + vector retrieval, Docker
+
 ### [Legal System](https://github.com/shadaneutron/legal-system)
 Bilingual Arabic/English law-firm management platform with case and client management, court-session scheduling, and an Egyptian-law RAG assistant with searchable conversation history.
 
