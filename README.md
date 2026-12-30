@@ -33,11 +33,6 @@ Classifies classical Arabic poetry into nine historical eras. The project includ
 
 **Stack:** Python, scikit-learn, pandas, Flask, AraBERT
 
-### [Eco Link Prototype](https://github.com/shadaneutron/Eco_Link_Prototype)
-Prototype work for Eco Link, an industrial waste marketplace for factories, recyclers, and logistics providers.
-
-**Stack:** TypeScript, React, Vite, Tailwind CSS
-
 ### [HabitFlow OS](https://github.com/shadaneutron/HabitFlow-OS-AI-Cognitive-Productivity-System)
 AI-assisted productivity system designed to reduce cognitive overload through prioritization, focus flows, brain-dump capture, and time blocking.
 
